@@ -37,13 +37,15 @@ Current role:
   to medical imaging. No further details are available yet; do not invent methods, datasets, or results.
 
 Experience:
-- Packaged App Development Analyst (ERP), Accenture, Canada Post Transformation Program (a multi-year SAP
-  modernization), India, Jan 2022 - Dec 2024. SAP integration developer: designed, built and maintained SAP CPI
-  iFlows in SAP BTP Integration Suite connecting SAP ERP with third-party systems; configured IDoc, OData, REST and
-  SOAP adapters; message mappings and Groovy scripts for transformation and dynamic routing; exception handling and
-  error alerts; IDocs and data migration during rollout; requirements sessions, technical specs and estimates;
-  unit-tested 20+ integration flows with Postman; post-go-live monitoring, incident root-cause analysis and fixes;
-  worked with vendors on cross-system issues; code reviews, Git, SAP user access and role management; documentation.
+- Software Developer, Accenture, Hyderabad, India (full-time, hybrid), Jan 2022 - Dec 2024. Worked on enterprise
+  software development projects: application development, programming, backend processing, API development and
+  software delivery. Developed and maintained application components; implemented programming and scripting for business
+  logic, data processing, workflows and automation; built API-based communication with REST, SOAP, OData and HTTP;
+  wrote Groovy scripts for application logic, data transformation, validation and message processing; designed data
+  processing workflows; debugged issues by analyzing logs, errors, request and response payloads; implemented error
+  handling and monitoring; collaborated with cross-functional teams; took part in development, testing, deployment
+  coordination and production support; used Git and Jira; wrote technical documentation.
+  Technical skills: Groovy, Python, REST APIs, SOAP, OData, HTTP, Git, Jira.
 
 Projects:
 - Sentinel AI: local-first cybersecurity investigation assistant, Ramya's Master's final project at Rowan University.
@@ -120,7 +122,7 @@ FALLBACK_ANSWERS = {
     "contact": f"You can reach Ramya at {CONTACT_EMAIL}, on LinkedIn ({LINKEDIN_URL}), or on GitHub ({GITHUB_URL}).",
     "skills": "**Ramya's key skills:**\n* **Languages:** Python, SQL, JavaScript, PHP, Groovy\n* **AI & LLMs:** RAG, semantic search, Sentence Transformers, Gemini API, LLM agents\n* **Enterprise integration:** SAP Integration Suite (CPI), REST, SOAP, OData, Groovy\n* **Cloud & DevOps:** AWS, Azure, Docker, Kafka, Linux, NGINX, Git, CI/CD\n* **Testing & security:** unit/integration testing, Postman, OAuth, SAML, RBAC",
     "projects": "**Ramya's projects:**\n* **Sentinel AI**: local-first AI agent for cybersecurity threat investigation (FastAPI, React, Ollama, Qwen 2.5, RAG)\n* **CloudPilot**: RAG-based cloud troubleshooting assistant (Sentence Transformers, Gemini, Streamlit)\n* **AI Interactive Portfolio**: this site, Flask + Gemini on Render\n* **AI-Based Order Processing Pipeline**: SAP CPI, Python ML, Kafka, Docker\n* **LLM Applications & Agent Workflows**: Rowan coursework\n* **Julius Silvert B2B Platform Audit & Redesign**: 42 defects found, redesigned front end with a product-finder chatbot\n* **Restaurant Database Management System**: PHP, MySQL",
-    "experience": "**Graduate Research Assistant, Rowan University (present):** AI and medical imaging research.\n\n**Packaged App Development Analyst, SAP Integration, Accenture (Jan 2022 - Dec 2024):** 3 years on Canada Post's SAP modernization: designed and supported SAP CPI iFlows on SAP BTP Integration Suite connecting SAP ERP with third-party systems (IDoc, OData, REST, SOAP), with Groovy scripts, message mappings, exception handling, testing of 20+ flows, and post-go-live support.",
+    "experience": "**Graduate Research Assistant, Rowan University (present):** AI and medical imaging research.\n\n**Software Developer, Accenture, Hyderabad, India (Jan 2022 - Dec 2024):** 3 years on enterprise software development: application components, backend processing and API development with REST, SOAP, OData and HTTP; Groovy scripting for data transformation, validation and message processing; debugging with logs and payload analysis; error handling and monitoring; testing, deployment coordination and production support, using Git and Jira.",
     "research": "Ramya is a Graduate Research Assistant at Rowan University, working on artificial intelligence for medical imaging.",
     "education": "Ramya is pursuing an MS in Computer Science at Rowan University (GPA 3.9/4.0). She holds a B.Tech in Electronics and Communication Engineering from Vignan University, India (2022).",
     "sentinel": f"**Sentinel AI** is Ramya's local-first cybersecurity investigation assistant, built as her Master's final project at Rowan University. An AI agent picks the right tools for each case (email, URL, log analysis and knowledge retrieval), deterministic checks gather the evidence, RAG adds cited NIST, CISA and MITRE guidance, and Qwen 2.5 running locally through Ollama explains the risk in validated JSON. It classified 24/24 test cases correctly without RAG and reached 96.0% F1 with RAG, with no case data leaving the device. GitHub: {SENTINEL_URL}",
